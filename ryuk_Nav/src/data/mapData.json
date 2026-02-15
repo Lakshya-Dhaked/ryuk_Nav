@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    { "id": "entrance", "x": 0, "y": 0, "name": "Main Entrance" },
+    { "id": "hallway_start", "x": 0, "y": 10, "name": "Hallway Start" },
+    { "id": "reception", "x": 5, "y": 10, "name": "Reception Desk" },
+    { "id": "stairs", "x": 5, "y": 20, "name": "Stairs to 1st Floor" },
+    { "id": "lab_101", "x": 10, "y": 20, "name": "Computer Lab 101" }
+  ],
+  "edges": [
+    { "from": "entrance", "to": "hallway_start", "distance": 10 },
+    { "from": "hallway_start", "to": "reception", "distance": 5 },
+    { "from": "reception", "to": "stairs", "distance": 10 },
+    { "from": "stairs", "to": "lab_101", "distance": 5 }
+  ]
+}
